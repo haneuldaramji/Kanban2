@@ -1,0 +1,21 @@
+
+Running Gradle task 'assembleDebug'...                          
+One or more plugins require a higher Android NDK version.
+Fix this issue by adding the following to /home/ubuntu/KanBan/frontend/android/app/build.gradle:
+android {
+  ndkVersion "27.0.12077973"
+  ...
+}
+
+Checking the license for package Android SDK Build-Tools 35 in /home/ubuntu/android-sdk/licenses
+License for package Android SDK Build-Tools 35 accepted.
+Preparing "Install Android SDK Build-Tools 35 v.35.0.0".
+"Install Android SDK Build-Tools 35 v.35.0.0" ready.
+Installing Android SDK Build-Tools 35 in /home/ubuntu/android-sdk/build-tools/35.0.0
+"Install Android SDK Build-Tools 35 v.35.0.0" complete.
+"Install Android SDK Build-Tools 35 v.35.0.0" finished.
+[=========                              ] 25%                                   
+[=========                              ] 25% Fetch remote repository...        
+[=======================================] 100% Fetch remote repository...       
+Running Gradle task 'assembleDebug'...                            139.5s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk

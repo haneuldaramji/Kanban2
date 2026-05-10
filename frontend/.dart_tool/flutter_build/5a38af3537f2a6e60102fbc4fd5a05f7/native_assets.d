@@ -1,0 +1,1 @@
+ /home/ubuntu/KanBan/frontend/.dart_tool/flutter_build/5a38af3537f2a6e60102fbc4fd5a05f7/native_assets.yaml: 
